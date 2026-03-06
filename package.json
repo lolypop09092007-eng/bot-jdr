@@ -1,0 +1,18 @@
+{
+  "name": "bot-jdr",
+  "version": "1.0.0",
+  "description": "Bot Discord JdR",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
